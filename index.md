@@ -15,11 +15,12 @@ One of the most valuable skills I have developed is the ability to evaluate how 
 I have also gained a greater appreciation for the importance of communication, collaboration, and software quality. Learning about Agile methodologies in Software Development Lifecycles demonstrated how developers must work together, respond to changing requirements, and communicate technical decisions to different stakeholders. I could relate these ideas to my experience as an electrician, where coordinating with other trades and management was a regular part of my work. Additionally, Software Testing, Automation, and Quality Assurance taught me that functioning code is not necessarily reliable or secure. Combined with my database coursework, this strengthened my understanding of testing, data integrity, and the importance of considering security throughout development.
 
 Overall, I believe the program has improved my problem-solving abilities and given me a broader understanding of what is involved in developing reliable software. Developing my ePortfolio has given me an opportunity to demonstrate these skills by revisiting an Android weight-tracking application I originally developed in an earlier course. Rather than selecting three separate projects, I chose to build upon the same application through three enhancements. The first focused on improving its software architecture and adding new functionality, the second introduced a weight-prediction algorithm using historical data, and the third addressed database security and data integrity. Together, these enhancements demonstrate how I have applied different areas of computer science to improve an existing application and reflect the technical skills I have developed throughout the program.
+
 ---
 
-## Enhancements
-### 1. Software Design and Engineering
-[View Enhancement One]()
+# Enhancements
+## 1. Software Design and Engineering
+[View Enhancement One]({{ '/EnhancementOne.html' | relative_url }})
 
 
 
