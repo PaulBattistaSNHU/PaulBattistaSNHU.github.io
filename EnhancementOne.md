@@ -16,4 +16,4 @@ history and estimating body-fat percentage. These improvements helped separate t
 easier to maintain and add functionality.
 
 ## Application Screenshots
-![Weight history line graph]({{ '/screenshots/WeightGraph.png' | relative_url }})
+![Weight history line graph]({{ '/Screenshots/WeightGraph.png' | relative_url }})
