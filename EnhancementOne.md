@@ -16,4 +16,4 @@ history and estimating body-fat percentage. These improvements helped separate t
 easier to maintain and add functionality.
 
 ## Application Screenshots
-![Weight history Cards]({{ '/Screenshots/Weightcards.png' | relative_url }}){: width="300"}![Weight history line graph]({{ '/Screenshots/WeightGraph.png' | relative_url }}){: width="300"}![BodyfatCalculator]({{ '/Screenshots/Calculator.png' | relative_url }}){: width="300"}
+![Weight history Cards]({{ '/Screenshots/Weightcards.png' | relative_url }}){: width="30%"}![Weight history line graph({{'/Screenshots/WeightGraph.png' | relative_url }}){: width="30%"}![BodyfatCalculator]({{ '/Screenshots/Calculator.png' | relative_url }}){: width="30%"}
