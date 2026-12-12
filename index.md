@@ -19,8 +19,12 @@ Overall, I believe the program has improved my problem-solving abilities and giv
 ---
 
 # Enhancements
+
+---
 ## 1. Software Design and Engineering
 [View Enhancement One]({{ '/EnhancementOne.html' | relative_url }})
+
+---
 
 
 
