@@ -3,8 +3,8 @@ layout: default
 title: Enhancement One
 ---
 
-[return]({{ '/' | relative_url }}) | 
-[Enhancement Two]({{ '/EnhancementTWo.html' | relative_url }}) |
+[Return]({{ '/' | relative_url }}) | 
+[Enhancement Two]({{ '/EnhancementTwo.html' | relative_url }}) |
 [Enhancement Three]({{ '/EnhancementThree.html' | relative_url }})
 
 # Enhancement One: Software Design and Engineering
