@@ -32,3 +32,27 @@ I believe this enhancement primarily demonstrates progress toward Course Outcome
 One of the biggest challenges was realizing how much work would be involved in reorganizing code that already functioned. Returning to the project after several months also made me recognize the importance of readable code and documentation, since I sometimes struggled to understand my own earlier implementations. 
 
 Overall, this enhancement taught me that improving software is not always as straightforward as adding features. What initially seemed like a few relatively simple additions became a larger process of reconsidering how the application was organized. It also reinforced some of the Agile development principles I learned in previous courses, particularly the importance of adapting designs as requirements change and improving software incrementally.
+
+---
+
+## Relevant Source Code
+### Application Architecture
+- [MainActivity.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/main/java/com/snhu/projecttwopaulbattista/MainActivity.java)
+- [WeightRepository.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/main/java/com/snhu/projecttwopaulbattista/WeightRepository.java)
+- [WeightEntriesFragment.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/main/java/com/snhu/projecttwopaulbattista/WeightEntriesFragment.java)
+
+### Graph Visualization
+- [WeightGraphFragment.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/main/java/com/snhu/projecttwopaulbattista/WeightGraphFragment.java)
+- [WeightGraphDataProcessor.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/main/java/com/snhu/projecttwopaulbattista/WeightGraphDataProcessor.java)
+
+### Body-Fat Calculator
+- [BodyFatFragment.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/main/java/com/snhu/projecttwopaulbattista/BodyFatFragment.java)
+- [BodyFatCalculator.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/main/java/com/snhu/projecttwopaulbattista/BodyFatCalculator.java)
+
+### Unit Tests
+- [WeightGraphDataProcessorTest.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/test/java/com/snhu/projecttwopaulbattista/WeightGraphDataProcessorTest.java)
+- [BodyFatCalculatorTest.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/test/java/com/snhu/projecttwopaulbattista/BodyFatCalculatorTest.java)
+
+---
+
+[View Complete Android Project](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
