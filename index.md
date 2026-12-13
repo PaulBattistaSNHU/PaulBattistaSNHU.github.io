@@ -26,6 +26,14 @@ Overall, I believe the program has improved my problem-solving abilities and giv
 
 ---
 
+## 2. Algorithms and Data Structures
+[View Enhancement Two]({{ '/EnhancementTwo.html' | relative_url }})
 
+---
+## 3. DataBase
+[View Enhancement Three]({{ '/EnhancementThree.html' | relative_url }})
+
+---
+## Link to Code Review
 
 [Code Review](https://youtu.be/fFlyo0LK8c4)
