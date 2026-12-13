@@ -49,4 +49,5 @@ to provide additional functionality.
 - [WeightPredictionCalculatorTest.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/test/java/com/snhu/projecttwopaulbattista/WeightPredictionCalculatorTest.java)
   — Verifies the algorithm using different input scenarios.
 
+---
 [View Complete Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
