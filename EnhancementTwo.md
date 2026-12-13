@@ -7,7 +7,7 @@ title: Enhancement Two
 [Enhancement One]({{ '/EnhancementOne.html' | relative_url }}) |
 [Enhancement Three]({{ '/EnhancementThree.html' | relative_url }})
 
-#Enhancement Two: Algorithms and Data Structures
+# Enhancement Two: Algorithms and Data Structures
 ## Overview
 The second enhancement to my Android weight-tracking application focused on implementing a weight-prediction feature using historical measurements.
 I developed an ordinary least-squares linear regression algorithm to identify trends in recorded weights and estimate a user's weight on a selected
