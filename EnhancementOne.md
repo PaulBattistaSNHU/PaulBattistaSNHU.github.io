@@ -55,7 +55,8 @@ Overall, this enhancement taught me that improving software is not always as str
 
 ---
 
-[View Complete Android Project](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
+[View Enhanced Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/WeightTracker_Final) |
+[View Original Artifact](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/UnenhancedArtifact)
 
 ---
 [Return]({{ '/' | relative_url }}) | 
