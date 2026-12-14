@@ -30,7 +30,7 @@ Overall, I believe the program has improved my problem-solving abilities and giv
 [View Enhancement Two]({{ '/EnhancementTwo.html' | relative_url }})
 
 ---
-## 3. DataBase
+## 3. DataBases
 [View Enhancement Three]({{ '/EnhancementThree.html' | relative_url }})
 
 ---
