@@ -51,3 +51,8 @@ to provide additional functionality.
 
 ---
 [View Complete Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
+
+---
+[Return]({{ '/' | relative_url }}) | 
+[Enhancement One]({{ '/EnhancementOne.html' | relative_url }}) |
+[Enhancement Three]({{ '/EnhancementThree.html' | relative_url }})
