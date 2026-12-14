@@ -50,7 +50,8 @@ to provide additional functionality.
   — Verifies the algorithm using different input scenarios.
 
 ---
-[View Complete Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
+[View Enhanced Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/WeightTracker_Final) |
+[View Original Artifact](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/UnenhancedArtifact)
 
 ---
 [Return]({{ '/' | relative_url }}) | 
