@@ -39,8 +39,5 @@ Overall, I believe the program has improved my problem-solving abilities and giv
 [Code Review](https://youtu.be/fFlyo0LK8c4)
 ---
 
-## Link to Enhanced Artifact Repo
-[View Enhanced Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/WeightTracker_Final)
-
-## Link to Original Artifact Repo
+[View Enhanced Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/WeightTracker_Final) |
 [View Original Artifact](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/UnenhancedArtifact)
