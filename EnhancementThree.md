@@ -37,3 +37,8 @@ title: Enhancement Three
 
 ---
 [View Complete Android Project](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
+
+---
+[Return]({{ '/' | relative_url }}) | 
+[Enhancement Two]({{ '/EnhancementOne.html' | relative_url }}) |
+[Enhancement Three]({{ '/EnhancementTwo.html' | relative_url }})
