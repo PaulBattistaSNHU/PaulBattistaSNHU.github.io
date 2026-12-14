@@ -36,7 +36,8 @@ title: Enhancement Three
 - [DatabaseMigrationTest.java](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/blob/main/WeightTracker_Final/app/src/androidTest/java/com/snhu/projecttwopaulbattista/DatabaseMigrationTest.java) — Verifies database upgrades and preservation of existing records.
 
 ---
-[View Complete Android Project](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
+[View Enhanced Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/WeightTracker_Final) |
+[View Original Artifact](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/UnenhancedArtifact)
 
 ---
 [Return]({{ '/' | relative_url }}) | 
