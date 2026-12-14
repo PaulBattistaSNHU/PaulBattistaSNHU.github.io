@@ -18,7 +18,7 @@ Overall, I believe the program has improved my problem-solving abilities and giv
 
 ---
 
-# Enhancements
+# Artifacts, Source Code, and Code Review Video
 
 ---
 ## 1. Software Design and Engineering
@@ -37,3 +37,7 @@ Overall, I believe the program has improved my problem-solving abilities and giv
 ## Link to Code Review
 
 [Code Review](https://youtu.be/fFlyo0LK8c4)
+---
+
+## Link to Full Project Repository Source Code
+[View Complete Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
