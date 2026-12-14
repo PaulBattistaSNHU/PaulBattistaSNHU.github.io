@@ -15,7 +15,7 @@ future date. This involved processing date information, using a HashMap to organ
 existing application through a dedicated Prediction Fragment. The enhancement demonstrates the practical application of algorithms and data structures
 to provide additional functionality.
 
-## Screenshot
+## Screenshots
 ![PredictionScreen]({{ '/Screenshots/PredictionScreen.png' | relative_url }}){: width="45%"} &nbsp; ![PredictionScreen2]({{ '/Screenshots/PredictionScreen2.png' | relative_url }}){: width="45%"}
 
 ---
