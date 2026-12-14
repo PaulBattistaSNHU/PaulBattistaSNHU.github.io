@@ -35,8 +35,8 @@ Overall, I believe the program has improved my problem-solving abilities and giv
 
 ---
 ## Link to Code Review
-
 [Code Review](https://youtu.be/fFlyo0LK8c4)
+
 ---
 
 [View Enhanced Android Application](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone/tree/main/WeightTracker_Final) |
