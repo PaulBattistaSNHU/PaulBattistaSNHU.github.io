@@ -56,3 +56,8 @@ Overall, this enhancement taught me that improving software is not always as str
 ---
 
 [View Complete Android Project](https://github.com/PaulBattistaSNHU/WeightTrackerApp-CS499Capstone)
+
+---
+[Return]({{ '/' | relative_url }}) | 
+[Enhancement Two]({{ '/EnhancementTwo.html' | relative_url }}) |
+[Enhancement Three]({{ '/EnhancementThree.html' | relative_url }})
